@@ -1,3 +1,10 @@
+linux-deepin-latest (23.01.01.54) unstable; urgency=medium
+
+  * update all kernel to 6.18.67
+
+ -- lichenggang <lichenggang@uniontech.com>  Tue, 08 Dec 2026 10:00:00 +0800
+
+
 linux-deepin-latest (23.01.01.53) unstable; urgency=medium
 
   * update all kernel to 6.18.63
