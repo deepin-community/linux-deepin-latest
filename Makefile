@@ -1,6 +1,6 @@
-amd64_abiname=6.18.63
-arm64_abiname=6.18.63
-loong64_abiname=6.18.63
+amd64_abiname=6.18.67
+arm64_abiname=6.18.67
+loong64_abiname=6.18.67
 ARCH_BUILD :=$(shell uname -m)
 all: build
 build:
